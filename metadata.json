@@ -1,0 +1,6 @@
+{
+  "name": "VaaniKavach",
+  "description": "AI-powered Real-Time Scam & Deepfake Call Shield for Indian users with live Hindi/English transcription, Family Auto-Alert, 1930/Sanchar Saathi reporting, and Cyber Cell analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

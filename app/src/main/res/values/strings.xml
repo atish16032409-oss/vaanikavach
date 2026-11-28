@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">VaaniKavach</string>
+    <string name="app_tagline">AI Scam &amp; Deepfake Call Shield</string>
+
+    <!-- Navigation -->
+    <string name="nav_live_guard">Live Guard</string>
+    <string name="nav_family_1930">Family &amp; 1930</string>
+    <string name="nav_cyber_cell">Cyber Cell</string>
+
+    <!-- Live Guard -->
+    <string name="live_guard_title">Live Call Shield</string>
+    <string name="status_standby">SHIELD STANDBY</string>
+    <string name="status_listening">LISTENING LIVE</string>
+    <string name="status_analyzing">AI SCANNING…</string>
+    <string name="status_safe">VERIFIED SAFE</string>
+    <string name="status_suspicious">SUSPICIOUS CALL</string>
+    <string name="status_danger">SCAM DANGER</string>
+    <string name="btn_start_call_listen">Start Call &amp; Listen</string>
+    <string name="btn_stop_listening">Stop Listening</string>
+    <string name="btn_end_block">End &amp; Block Call</string>
+    <string name="btn_analyze_transcript">Analyze with AI</string>
+    <string name="btn_file_1930">Report to 1930</string>
+    <string name="sample_scripts_header">Test Sample Call Scripts</string>
+    <string name="transcript_placeholder">Live Hindi/English speech appears here, or paste a suspicious call transcript…</string>
+    <string name="mic_permission_needed">Microphone permission is needed for live Hindi/English speech transcription.</string>
+
+    <!-- Family & 1930 -->
+    <string name="family_title">Family Shield &amp; 1930</string>
+    <string name="auto_alert_label">Auto-Alert Family Member</string>
+    <string name="auto_alert_desc">Instantly notify your trusted contact when VaaniKavach detects a high-risk scam or deepfake call.</string>
+    <string name="btn_edit_contact">Edit</string>
+    <string name="btn_send_sos">Test Alert SMS</string>
+    <string name="report_1930_title">1930 &amp; Sanchar Saathi</string>
+    <string name="report_1930_btn">Report to 1930 / Sanchar Saathi</string>
+    <string name="btn_copy_report">Copy Report</string>
+    <string name="btn_share_report">Share</string>
+    <string name="btn_dial_1930">Dial 1930</string>
+
+    <!-- Cyber Cell Dashboard -->
+    <string name="cyber_cell_title">Cyber Cell Dashboard</string>
+    <string name="federated_badge_title">Federated Scam-Brain</string>
+    <string name="federated_badge_live">LIVE • SIMULATED TELEMETRY</string>
+    <string name="metric_total_blocked">Total Scams Blocked</string>
+    <string name="metric_your_blocks">Blocked on Device</string>
+    <string name="top_scam_types">Top Scam Threats in India</string>
+</resources>
