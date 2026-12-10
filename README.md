@@ -18,9 +18,4 @@ VaaniKavach is a Kotlin Android application focused on real-time voice protectio
 - `metadata.json` — Project metadata configuration
 - `build.gradle.kts`, `gradle.properties`, `settings.gradle.kts` — Root Gradle build configuration
 
-## Getting Started
 
-### 1. Clone the repository
-```bash
-git clone [https://github.com/atish16032409-oss/vaanikavach.git](https://github.com/atish16032409-oss/vaanikavach.git)
-cd vaanikavach
